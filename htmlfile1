@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Myntra Style Page</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+        }
+
+        /* NAVBAR */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: white;
+            padding: 15px 40px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        .navbar .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #ff3f6c;
+        }
+
+        .navbar ul {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+
+        .navbar ul li {
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        /* Banner */
+        .banner {
+            background: url('https://via.placeholder.com/1500x400/ff3f6c/ffffff?text=Myntra+Sale') no-repeat center/cover;
+            height: 350px;
+            margin-bottom: 30px;
+        }
+
+        /* Product Grid */
+        .product-container {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            padding: 20px 40px;
+        }
+
+        .product-card {
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        .product-card:hover {
+            transform: scale(1.05);
+        }
+
+        .product-card img {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+        }
+
+        .product-info {
+            padding: 15px;
+        }
+
+        .product-info h3 {
+            margin: 0;
+            font-size: 18px;
+        }
+
+        .product-info p {
+            margin: 5px 0;
+            color: gray;
+        }
+
+        .price {
+            color: #ff3f6c;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <div class="navbar">
+        <div class="logo">Myntra</div>
+        <ul>
+            <li>Men</li>
+            <li>Women</li>
+            <li>Kids</li>
+            <li>Home & Living</li>
+            <li>Beauty</li>
+        </ul>
+    </div>
+
+    <!-- Banner Section -->
+    <div class="banner"></div>
+
+    <!-- Product Grid -->
+    <div class="product-container">
+
+        <div class="product-card">
+            <img src="https://via.placeholder.com/300x400" alt="Product">
+            <div class="product-info">
+                <h3>T-Shirt</h3>
+                <p>Roadster</p>
+                <p class="price">₹499</p>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <img src="https://via.placeholder.com/300x400" alt="Product">
+            <div class="product-info">
+                <h3>Sneakers</h3>
+                <p>Nike</p>
+                <p class="price">₹3,999</p>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <img src="https://via.placeholder.com/300x400" alt="Product">
+            <div class="product-info">
+                <h3>Watch</h3>
+                <p>Fossil</p>
+                <p class="price">₹7,999</p>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <img src="https://via.placeholder.com/300x400" alt="Product">
+            <div class="product-info">
+                <h3>Jeans</h3>
+                <p>Levi’s</p>
+                <p class="price">₹1,899</p>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
+
